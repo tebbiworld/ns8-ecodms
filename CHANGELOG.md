@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.2 — 2026-12-28
+
+- ecoDMS 26.01-03 → 26.01-04 (automatic upstream update).
+
 ## 1.1.1 — 2026-11-09
 
 - ecoDMS 26.01-02 → 26.01-03 (automatic upstream update).
